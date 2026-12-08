@@ -440,10 +440,11 @@
 .ph-qrcode{ width: 140px; height: 140px; }
 .ph-qrcode img, .ph-qrcode canvas, .ph-qrcode table{ border-radius: 6px; }
 .ph-badge-link{ display: inline-block; line-height: 0; }
-.ph-badge{ height: 66px; width: auto; }
-/* Google's badge PNG has built-in padding; Apple's SVG has none, so size it
+.ph-page .ph-badge{ height: 66px; width: auto; }
+/* Scoped under .ph-page so these beat ".ph-page img { height: auto }".
+   Google's badge PNG has built-in padding; Apple's SVG has none, so size it
    to match the visible height of the Google badge. */
-.ph-badge-apple{ height: 46px; margin: 10px 0; }
+.ph-page .ph-badge-apple{ height: 46px; margin: 10px 0; }
 
 .ph-disclaimer{
   max-width: 640px;
@@ -517,7 +518,7 @@
   .ph-highlight-grid{ grid-template-columns: 1fr; }
   .ph-cta-row{ gap: 32px; }
   .ph-qrcode{ width: 120px; height: 120px; }
-  .ph-badge{ height: 58px; }
-  .ph-badge-apple{ height: 40px; margin: 9px 0; }
+  .ph-page .ph-badge{ height: 58px; }
+  .ph-page .ph-badge-apple{ height: 40px; margin: 9px 0; }
   .ph-hero-icon{ width: 88px; height: 88px; border-radius: 22px; }
 }
